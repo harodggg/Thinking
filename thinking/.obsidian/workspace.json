@@ -4,39 +4,24 @@
     "type": "split",
     "children": [
       {
-        "id": "7fbd1d1496374d06",
+        "id": "c134dea77e4e3adc",
         "type": "tabs",
         "children": [
           {
-            "id": "4e61e61c88797eb9",
+            "id": "17e42681af5a9dce",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "20-知识库/身份识别.md",
+                "file": "00-日记/2026-12-05.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "身份识别"
-            }
-          },
-          {
-            "id": "3070b14f649d1c23",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "20-知识库/身份识别.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "身份识别"
+              "title": "2026-12-05"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -114,7 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "20-知识库/身份识别.md",
+                "file": "00-日记/2026-11-29.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -133,7 +118,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "20-知识库/身份识别.md",
+                "file": "00-日记/2026-11-29.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -176,7 +161,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "20-知识库/身份识别.md",
+                "file": "00-日记/2026-12-05.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -199,38 +184,49 @@
       "canvas:新建白板": false,
       "daily-notes:打开/创建今天的日记": false,
       "templates:插入模板": false,
-      "command-palette:打开命令面板": false,
-      "bases:新建数据库": false
+      "command-palette:打开命令面板": false
     }
   },
-  "active": "3070b14f649d1c23",
+  "active": "17e42681af5a9dce",
   "lastOpenFiles": [
-    "90-附件/Pasted image 20261119224710.png",
-    "20-知识库/身份识别.md",
-    "10-项目/obsidian的用处-- 第二个大脑。.md",
-    "90-附件/Pasted image 20261119223252.png",
-    "00-日记/2026-11-18.md",
-    "未命名.canvas",
-    "10-项目/散户没钱，游戏结束.md",
-    "90-附件/585a5129ade742e671a8b4cb8977dff5.jpg",
-    "20-知识库/ARR.md",
-    "20-知识库/勾股定理.md",
+    "20-知识库/我还是很喜欢机器人 火箭 机械 生命 马达 火药 策略 算法 自然的。  比我喜欢 资本 多很多。 研究钱的流转， 套利， 只是为了生存。.md",
+    "00-日记/2026-12-05.md",
+    "00-日记/2026-12-04.md",
+    "20-知识库/数学.md",
+    "20-知识库/心理图像.md",
+    "20-知识库/做简单的事情 享受简单的事情.md",
+    "00-日记/2026-12-03.md",
     "20-知识库/毕达哥拉斯.md",
-    "20-知识库/workflow.md",
-    "20-知识库/vim.md",
-    "20-知识库/泰勒斯.md",
-    "20-知识库/水是万物的本源.md",
-    "20-知识库/万物皆数.md",
-    "20-知识库/obsidian.md",
+    "00-日记/2026-12-01.md",
+    "20-知识库/梦想，研究一个事物持续很多年.md",
+    "20-知识库/做数学，研究数学也这样吗?.md",
+    "20-知识库/刻意练习.md",
+    "00-日记/2026-11-30.md",
+    "20-知识库/xm-5.md",
+    "00-日记/2026-11-29.md",
+    "00-日记/2026-11-28.md",
+    "00-日记/2026-11-28 1.md",
+    "00-日记/2026-11-27.md",
+    "20-知识库/主体性-自我选择方向的能力.md",
+    "20-知识库/身份识别.md",
+    "90-附件/Pasted image 20261127140945.png",
+    "90-附件/Pasted image 20261127140922.png",
+    "90-附件/Pasted image 20261127140849.png",
+    "20-知识库/愿景很重要.md",
+    "00-日记/2026-11-26.md",
+    "20-知识库/哲学.md",
+    "00-日记/2026-11-24.md",
+    "未命名.canvas",
+    "00-日记/2026-11-22.md",
+    "00-日记/2026-11-21.md",
+    "90-附件/Pasted image 20261119224710.png",
+    "90-附件/Pasted image 20261119223252.png",
+    "90-附件/585a5129ade742e671a8b4cb8977dff5.jpg",
     "未命名 1.canvas",
-    "00-日记/文章-复杂系统观察.md",
-    "00-日记/水是万物的本源.md",
-    "00-日记/反脆弱.md",
     "00-日记/未命名 1.base",
     "00-日记/未命名 3.base",
     "00-日记/未命名 2.base",
     "00-日记/未命名.base",
-    "欢迎.md",
     "90-附件",
     "20-知识库",
     "10-项目",
